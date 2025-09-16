@@ -1,4 +1,5 @@
-#  Coffee Sales & Market Analysis  
+#  Coffee-Sales-Analysis-Using-SQL
+ 
 
 ##  Project Level  
 Intermediate SQL Project  
@@ -13,11 +14,11 @@ To evaluate coffee sales performance and market opportunities by analyzing city-
 
 This ER diagram represents the database structure for the Coffee Sales project.
 
-![Coffee Sales ER Diagram](images/coffee_sales_er.png) 
+![Coffee Sales ER Diagram](https://github.com/Nagarjuna141/Coffee-Sales-Analysis-Using-SQL/blob/main/Schema%20.png) 
 
 ---
 
-## 📊 Report  
+##  Report  
 
 ```sql
 -- How many people in each city are estimated to consume coffee?
